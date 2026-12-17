@@ -1,0 +1,6 @@
+.superpowers/
+build/
+*.addon64
+*.pdb
+edrt.cfg
+out/
